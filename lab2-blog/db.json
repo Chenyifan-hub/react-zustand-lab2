@@ -1,0 +1,20 @@
+{
+  "posts": [
+    {
+      "id": "react-notes",
+      "title": "我的 React 学习笔记",
+      "category": "技术",
+      "summary": "从组件职责和状态位置开始。",
+      "content": "先列出界面各部分的职责，再决定数据由哪个组件持有。",
+      "publishedAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "library-walk",
+      "title": "周末去图书馆",
+      "category": "生活",
+      "summary": "",
+      "content": "周末给自己留了一段不看手机的阅读时间。这篇文章故意留空摘要，可以用于检查摘要兜底。",
+      "publishedAt": "2026-12-02T08:00:00.000Z"
+    }
+  ]
+}
